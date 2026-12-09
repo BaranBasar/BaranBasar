@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there, I'm Murat Baran Başar 👋
 
-<!--
-**BaranBasar/BaranBasar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a software development student focusing on Python and version control systems.
+Currently, I am actively working on improving my skills in Software Development and Cybersecurity, while sharing my projects and comprehensive study guides for beginners.
 
-Here are some ideas to get you started:
+### 🎯 Current Goals & Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Software Development**
+  Building clean, practical applications and mastering core programming concepts.
+* **Cybersecurity**
+  Learning security fundamentals, secure coding practices, and defensive tools.
+
+### 🛠️ Technologies & Tools
+
+* **Languages:** Python
+* **Version Control:** Git & GitHub
+* **Environment:** PyCharm & Jupyter Notebook
+
+### 📌 Featured Work
+
+* **Guclu-Sifre-Olusturucu**
+  A command-line password generator and manager built with Python.
+* **Python-PyCharm-Git-and-GitHub-Guide**
+  A complete beginner-friendly cheat sheet covering Python fundamentals, OOP, PyCharm, and Git/GitHub workflows.
