@@ -17,8 +17,6 @@ Currently, I am actively working on improving my skills in Software Development 
 * **Environment:** PyCharm & Jupyter Notebook
 
 ### 📌 Featured Work
-
-* **Guclu-Sifre-Olusturucu**
-  A command-line password generator and manager built with Python.
-* **Python-PyCharm-Git-and-GitHub-Guide**
-  A complete beginner-friendly cheat sheet covering Python fundamentals, OOP, PyCharm, and Git/GitHub workflows.
+* **[First-Aim-Trainer-Turtle](https://github.com):** A customizable FPS-style Aim Trainer game built with Python's Turtle module.
+* **[Strong-Password-Generator](https://github.com):** A command-line password generator and manager built with Python.
+* **[Python-PyCharm-Git-and-GitHub-Guide](https://github.com):** A complete beginner-friendly cheat sheet covering Python fundamentals, OOP, PyCharm, and Git/GitHub workflows.
